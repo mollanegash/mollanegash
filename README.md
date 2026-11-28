@@ -1,42 +1,42 @@
 # Molla Negash
 **Computer Science Patent Examiner | Systems & Enterprise Architecture**
 
-Background in **Computer Science & Economics**, focused on systems thinking, enterprise architecture, and data analysis. Evaluating complex software, distributed architectures, and data-intensive systems alongside reference work in systems architecture and data engineering pipelines for energy, environmental, and natural-resource information systems.
+Background in **Computer Science & Economics**, focused on systems thinking, enterprise architecture, system design, and data analysis. Evaluating complex software, distributed architectures, and data-intensive systems during duty hours, alongside independent off-duty architectural reference work and data modeling for energy, environmental, water, and natural-resource information systems.
 
 ---
 
-## Systems & Architecture
+## Off-Duty Architectural & Data Reference Models
 
 ### Enterprise IoT Kafka Gateway
-Event-driven telemetry ingestion and alerting architecture designed for high-throughput sensor streams and real-time alert evaluation (**10K+ RPS, 99.9% availability**).
+Reference architecture for event-driven telemetry ingestion and threshold alerting designed for high-throughput sensor streams and real-time event evaluation (**10K+ RPS, 99.9% availability**).
 - **Repository:** [enterprise-iot-kafka-gateway](https://github.com/mollanegash/enterprise-iot-kafka-gateway)
 
-### Azure RAG Platform
-Retrieval-Augmented Generation architecture combining vector search, grounded citations, and container orchestration for high-volume enterprise document retrieval (**sub-150ms inference**).
-- **Repository:** [azure-rag-platform](https://github.com/mollanegash/azure-rag-platform)
-
-### Spring AI Threat Detection Platform
-Event-driven security analytics architecture integrating real-time event streaming and AI-assisted scoring for low-latency anomaly and threat evaluation (**sub-150ms**).
-- **Repository:** [spring-ai-threat-platform](https://github.com/mollanegash/spring-ai-threat-platform)
-
 ### Data Caching & Latency Optimization
-Cache-Aside architectural benchmark demonstrating read-path latency reduction and database load reduction (**85 ms DB → 2 ms Redis**).
+Cache-Aside architectural benchmark evaluating read-path latency and database load trade-offs (**85 ms DB → 2 ms Redis**).
 - **Repository:** [spring-redis-performance](https://github.com/mollanegash/spring-redis-performance)
+
+### Regulatory Intelligence Pipeline Model
+Reference backend architecture for concurrent regulatory text processing, structured scoring, and relational persistence.
+- **Repository:** [llm-regulatory-intelligence-engine](https://github.com/mollanegash/llm-regulatory-intelligence-engine)
+
+### Document Retrieval & Event Analytics Prototypes
+Exploratory reference architectures examining enterprise document search, streaming event evaluation, and cloud deployment patterns.
+- **Repositories:** [azure-rag-platform](https://github.com/mollanegash/azure-rag-platform) · [spring-ai-threat-platform](https://github.com/mollanegash/spring-ai-threat-platform)
 
 ---
 
-## Computer Science & Systems Capabilities
+## Architecture & Data Capabilities
 
-- **Systems & Enterprise Architecture:** Distributed Systems, Event-Driven Architecture, Microservices, API Design, Cloud Infrastructure (Azure, AWS, GCP)
-- **Data Pipelines, AI & Storage:** Data Engineering, Stream Processing (Apache Kafka), Retrieval-Augmented Generation (RAG), Relational & Search Data Layers (PostgreSQL, Redis, OpenSearch, Elasticsearch, Azure AI Search)
-- **Analytical & Technical Foundation:** Computer Science & Economics, Systems Thinking, Enterprise Architecture, Quantitative & Resource Data Analysis, Java & Spring Ecosystem, Containerization & IaC (Docker, Kubernetes, Terraform)
+- **Systems & Enterprise Architecture:** Systems Thinking, Enterprise Architecture, System Design, Distributed Systems, Event-Driven Architecture, Microservices, API Design, Cloud Infrastructure (AWS, GCP, Azure)
+- **Data Pipelines & Storage:** Data Engineering, Data Analysis, Stream Processing (Apache Kafka), Relational, Spatial & Search Data Layers (PostgreSQL, Redis, OpenSearch, Elasticsearch, Azure AI Search)
+- **Delivery & Infrastructure Tooling:** Containerization & IaC (Docker, Kubernetes, Terraform), Java & Spring Ecosystem, Structured Reference Prototyping
 
 ---
 
 ## Education
 
 - **M.S. in Computer Science** — Boston University
-- **B.S. in Economics & Management** — Mekelle University
+- **B.S. in Economics** — Mekelle University
 
 ---
 
