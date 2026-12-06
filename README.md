@@ -36,7 +36,7 @@ Exploratory reference architectures examining enterprise document search, stream
 ## Education
 
 - **M.S. in Computer Science** — Boston University
-- **B.S. in Economics** — Mekelle University
+- **B.S. in Economics and Management** — Mekelle University
 
 ---
 
