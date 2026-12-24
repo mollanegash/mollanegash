@@ -41,6 +41,6 @@ Exploratory reference architectures examining enterprise document search, stream
 ---
 
 ## Connect
-
 - **LinkedIn:** [linkedin.com/in/mollanegash](https://linkedin.com/in/mollanegash)
 - **GitHub:** [github.com/mollanegash](https://github.com/mollanegash)
+- **Google Scholar:** [scholar.google.com/citations?user=uGupeDAAAAAJ](https://scholar.google.com/citations?hl=en&user=uGupeDAAAAAJ)
