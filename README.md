@@ -1,11 +1,11 @@
-# Molla Negash
-**Computer Science Patent Examiner | Systems & Enterprise Architecture**
+# Molla D. Negash
+**Computer Science & Software Engineering | Economics**
 
-Background in **Computer Science & Economics**, focused on systems thinking, enterprise architecture, system design, and data analysis. Evaluating complex software, distributed architectures, and data-intensive systems during duty hours, alongside independent off-duty architectural reference work and data modeling for energy, environmental, water, and natural-resource information systems.
+Background in **Computer Science & Economics**, focused on systems thinking, enterprise architecture, system design, and data analysis. Independent architectural reference work and data modeling for energy, environmental, water, and natural-resource information systems.
 
 ---
 
-## Off-Duty Architectural & Data Reference Models
+## Architectural & Data Reference Models
 
 ### Enterprise IoT Kafka Gateway
 Reference architecture for event-driven telemetry ingestion and threshold alerting designed for high-throughput sensor streams and real-time event evaluation (**10K+ RPS, 99.9% availability**).
