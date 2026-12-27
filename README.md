@@ -40,7 +40,8 @@ Exploratory reference architectures examining enterprise document search, stream
 
 ---
 
-## Connect
+## Connect & Inquiries
+- **Organization (C2C / Consulting):** [Betsi Eco Hub](https://github.com/betsi-eco-hub) — software & data systems architecture for energy, environmental, water, and natural-resource information systems
 - **LinkedIn:** [linkedin.com/in/mollanegash](https://linkedin.com/in/mollanegash)
 - **GitHub:** [github.com/mollanegash](https://github.com/mollanegash)
 - **Google Scholar:** [scholar.google.com/citations?user=uGupeDAAAAAJ](https://scholar.google.com/citations?hl=en&user=uGupeDAAAAAJ)
