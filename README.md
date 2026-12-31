@@ -82,6 +82,14 @@ Exploratory reference implementations examining enterprise document retrieval, A
 
 <hr>
 
+<h2>Technical Background</h2>
+
+<p>
+Academic and professional background spanning Computer Science, Software Engineering, Economics, systems architecture, and data analysis. Technical experience includes backend software development, enterprise systems, distributed architectures, and data engineering.
+</p>
+
+<hr>
+
 <h2>Selected Publications</h2>
 
 <p>
@@ -106,45 +114,20 @@ Academic publications in economics and related research, including books and res
 
 <hr>
 
-<h2>Professional Experience</h2>
-
-<ul>
-  <li>
-    <strong>Patent Examiner (Computer Science)</strong> — United States Patent and Trademark Office (USPTO), October 2026–Present.
-  </li>
-
-  <li>
-    <strong>Managing Member &amp; Systems Architect</strong> — Betsi Eco Hub, December 2023–October 2026.
-  </li>
-
-  <li>
-    <strong>Senior Specialist of Software Engineering</strong> — LTM, January 2023–November 2023.
-  </li>
-
-  <li>
-    <strong>Software Developer / IT Analyst</strong> — Tata Consultancy Services (TCS), November 2021–December 2022.
-  </li>
-
-  <li>
-    <strong>Systems &amp; Data Analyst (Economics)</strong> — Ethiopian Government, March 2010–July 2016.
-    <br>
-    Environmental, health, and fleet data systems across Addis Ababa City Administration (AA City Admin), Ministry of Innovation and Technology (MoIT), and Ethiopian Public Health Institute (EPHI).
-  </li>
-</ul>
+<h2>Prior Organization</h2>
 
 <p>
-<em>Professional experience is listed for identification purposes only. This independent portfolio and its contents do not represent USPTO endorsement.</em>
+<strong><a href="https://github.com/betsi-eco-hub">Betsi Eco Hub</a></strong>
+— Software and data systems architecture for energy, environmental, water, and natural-resource information systems.
+</p>
+
+<p>
+<em>Prior organizational affiliation: December 2023 – October 2026.</em>
 </p>
 
 <hr>
 
 <h2>Connect &amp; Technical References</h2>
-
-<p>
-<strong>Prior Organization:</strong>
-<a href="https://github.com/betsi-eco-hub">Betsi Eco Hub</a>
-— Software and data systems architecture for energy, environmental, water, and natural-resource information systems.
-</p>
 
 <p>
 <a href="https://linkedin.com/in/mollanegash">LinkedIn</a> |
