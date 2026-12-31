@@ -4,7 +4,7 @@
 <h3 align="left">Computer Science &amp; Software Engineering | Systems Architecture </h3>
 
 <p>
-Background in <strong>Computer Science, Software Engineering, and Economics</strong>, with experience in software systems, enterprise architecture, system design, and data analysis. Technical interests include distributed systems, cloud-native platforms, event-driven architectures, and data engineering, particularly for energy, environmental, water, and natural-resource information systems.
+Background in <strong>Computer Science, Software Engineering </strong>, with experience in software systems, enterprise architecture, system design, and data analysis. Technical interests include distributed systems, cloud-native platforms, event-driven architectures, and data engineering, particularly for energy, environmental, water, and natural-resource information systems.
 </p>
 
 <p>
