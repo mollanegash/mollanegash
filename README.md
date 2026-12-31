@@ -1,10 +1,10 @@
 
 <h1 align="left">Molla D. Negash</h1>
 
-<h3 align="left">Computer Science &amp; Software Engineering | Systems Architecture </h3>
+<h3 align="left">Computer Science &amp; Software Engineering | Systems Architecture</h3>
 
 <p>
-Background in <strong>Computer Science, Software Engineering </strong>, with experience in software systems, enterprise architecture, system design, and data analysis. Technical interests include distributed systems, cloud-native platforms, event-driven architectures, and data engineering, particularly for energy, environmental, water, and natural-resource information systems.
+Background in <strong>Computer Science and Software Engineering</strong>, with experience in software systems, enterprise architecture, system design, and data analysis. Technical interests include distributed systems, cloud-native platforms, event-driven architectures, and data engineering, particularly for energy, environmental, water, and natural-resource information systems.
 </p>
 
 <p>
@@ -79,14 +79,6 @@ Exploratory reference implementations examining enterprise document retrieval, A
 
   <li><strong>Platform &amp; Cloud Operations:</strong> Application Hosting, DNS, Email Authentication, SSL/TLS, Staging Environments, Infrastructure Configuration, and Monitoring.</li>
 </ul>
-
-<hr>
-
-<h2>Technical Background</h2>
-
-<p>
-Academic and professional background spanning Computer Science, Software Engineering, Economics, systems architecture, and data analysis. Technical experience includes backend software development, enterprise systems, distributed architectures, and data engineering.
-</p>
 
 <hr>
 
